@@ -1,0 +1,12 @@
+{
+    "compillerOptions": {
+    "target": "ES2022",
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+    "types": ["node"],
+    "strict": true,
+    "skiplibCheck": true
+
+},
+"include": ["src/**/*.ts"]
+}
